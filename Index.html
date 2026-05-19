@@ -39,64 +39,89 @@ font-size:55px;
 color:cyan;
 text-shadow:0 0 20px cyan;
 margin-bottom:15px;
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sayim Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
 }
 
-.hero p{
-font-size:22px;
-color:#cbd5e1;
+body{
+background:linear-gradient(135deg,#000428,#004e92);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+padding:20px;
 }
 
-.btn{
-margin-top:35px;
-padding:14px 35px;
-background:cyan;
-color:black;
-font-weight:bold;
-text-decoration:none;
-border-radius:12px;
-}
-
-.section{
-padding:70px 20px;
+.container{
+width:100%;
+max-width:500px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:25px;
+box-shadow:0 0 25px rgba(0,255,255,0.4);
 text-align:center;
 }
 
-.title{
+h1{
 font-size:38px;
-margin-bottom:40px;
-color:cyan;
+color:#00ffff;
+text-shadow:0 0 15px cyan;
+margin-bottom:15px;
 }
 
-.cards{
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
-gap:25px;
+.line{
+width:80px;
+height:4px;
+background:cyan;
+margin:15px auto 30px;
+border-radius:10px;
 }
 
 .card{
-background:#111827;
-padding:30px;
-width:300px;
-border-radius:20px;
-box-shadow:0 0 15px rgba(0,255,255,0.2);
+background:rgba(0,0,0,0.35);
+padding:20px;
+border-radius:18px;
+margin-top:20px;
+transition:0.3s;
 }
 
-.card h3{
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 20px rgba(0,255,255,0.5);
+}
+
+h2{
+color:#38bdf8;
 margin-bottom:15px;
-color:cyan;
 }
 
-.card p{
+p{
+font-size:18px;
 line-height:1.8;
-color:#cbd5e1;
+color:#e2e8f0;
 }
 
-footer{
-padding:25px;
-text-align:center;
-background:#000;
-color:#94a3b8;
+.footer{
+margin-top:30px;
+font-size:14px;
+color:#cbd5e1;
 }
 
 </style>
@@ -105,66 +130,40 @@ color:#94a3b8;
 
 <body>
 
-<div class="hero">
+<div class="container">
 
-<h1>Sami Shariful Islam</h1>
+<h1>Sayim MD Shahariya Hossain</h1>
 
-<p>Student | Gamer | Sniper Player</p>
-
-<a href="#about" class="btn">Explore</a>
-
-</div>
-
-<section class="section" id="about">
-
-<h2 class="title">About Me</h2>
-
-<div class="cards">
+<div class="line"></div>
 
 <div class="card">
 
-<h3>About Me</h3>
+<h2>Student Information</h2>
 
 <p>
-Hello! I am <b>Sami Shariful Islam</b>.<br><br>
-
-Student ID: 2417116 <br>
-Department: Smart Computing <br>
-University: Kyungdong University, South Korea 🇰🇷 <br><br>
-
-I am passionate about technology, gaming and learning new skills.
-I enjoy playing Free Fire as a sniper player and creating creative online projects.
+🎓 Kyungdong University <br>
+💻 Department: Smart Computing <br>
+🆔 Student ID: 2417117
 </p>
 
 </div>
 
 <div class="card">
-<h3>Gaming</h3>
+
+<h2>About Me</h2>
 
 <p>
-Game: Free Fire <br>
-Role: Sniper <br>
-Team: Wizard
+Passionate about technology, creativity and learning new skills.
+Interested in building modern digital projects and exploring innovative ideas.
 </p>
-</div>
-
-<div class="card">
-<h3>Skills</h3>
-
-<p>
-HTML <br>
-Gaming Strategy <br>
-Leadership
-</p>
-</div>
 
 </div>
 
-</section>
+<div class="footer">
+✨ Welcome To My Profile ✨
+</div>
 
-<footer>
-Welcome To My Profile
-</footer>
+</div>
 
 </body>
 
